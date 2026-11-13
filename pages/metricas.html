@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Métricas locais — GameMix</title>
+  <meta name="description" content="Painel de uso do GameMix — apenas neste aparelho.">
+  <link rel="icon" href="../assets/icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../css/gamemix.css">
+  <link rel="stylesheet" href="../css/pages.css">
+  <script>
+    try {
+      var p = JSON.parse(localStorage.getItem("gamemix-prefs-v1") || "{}");
+      if (p.textScale) document.documentElement.style.setProperty("--text-scale", p.textScale);
+      if (p.reduceMotion) document.documentElement.dataset.reduceMotion = "1";
+    } catch (e) {}
+  </script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap bar">
+      <a class="brand" href="../index.html"><span class="brand-emoji" aria-hidden="true">🎮</span> GameMix</a>
+    </div>
+  </header>
+  <main class="wrap doc-main">
+    <nav class="doc-nav" aria-label="Institucional">
+      <a href="../index.html">Jogos</a>
+      <a href="educadores.html">Educadores</a>
+      <a href="privacidade.html">Privacidade</a>
+    </nav>
+    <h1>Métricas locais</h1>
+    <p class="doc-lead">Resumo anônimo salvo só neste navegador. Nada é enviado à internet.</p>
+    <div data-metrics-root></div>
+  </main>
+  <footer class="site-footer"><div class="wrap"><p>Exporte CSV para relatórios escolares com consentimento dos responsáveis.</p></div></footer>
+  <script type="module" src="../js/pages/metricas.js"></script>
+</body>
+</html>

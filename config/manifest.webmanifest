@@ -1,9 +1,9 @@
 {
   "name": "GameMix",
   "short_name": "GameMix",
-  "description": "Jogos digitais para brincar e aprender com toque na tela.",
-  "start_url": "./",
-  "scope": "./",
+  "description": "Microjogos educativos em português: 10 fases, estrelas, sem anúncios.",
+  "start_url": "../",
+  "scope": "../",
   "display": "standalone",
   "orientation": "portrait",
   "background_color": "#FFF8E7",
@@ -11,7 +11,7 @@
   "lang": "pt-BR",
   "icons": [
     {
-      "src": "assets/icon.svg",
+      "src": "../assets/icon.svg",
       "sizes": "any",
       "type": "image/svg+xml",
       "purpose": "any"

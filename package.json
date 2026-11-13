@@ -6,6 +6,7 @@
   "scripts": {
     "dev": "node scripts/static.mjs",
     "share": "node scripts/share.mjs",
+    "ci": "playwright test",
     "test": "playwright test",
     "test:report": "playwright show-report"
   },

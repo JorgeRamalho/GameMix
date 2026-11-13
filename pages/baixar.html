@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Baixar GameMix</title>
+  <meta name="description" content="Jogue no navegador ou baixe o GameMix para Windows — grátis, sem anúncios.">
+  <link rel="icon" href="../assets/icon.svg" type="image/svg+xml">
+  <link rel="manifest" href="../config/manifest.webmanifest">
+  <link rel="stylesheet" href="../css/gamemix.css">
+  <link rel="stylesheet" href="../css/pages.css">
+  <script>
+    try {
+      var p = JSON.parse(localStorage.getItem("gamemix-prefs-v1") || "{}");
+      if (p.textScale) document.documentElement.style.setProperty("--text-scale", p.textScale);
+      if (p.reduceMotion) document.documentElement.dataset.reduceMotion = "1";
+    } catch (e) {}
+  </script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap bar">
+      <a class="brand" href="../index.html"><span class="brand-emoji" aria-hidden="true">🎮</span> GameMix</a>
+    </div>
+  </header>
+  <main class="wrap doc-main">
+    <nav class="doc-nav" aria-label="Institucional">
+      <a href="../index.html">Jogar online</a>
+      <a href="sobre.html">Sobre</a>
+      <a href="educadores.html">Educadores</a>
+    </nav>
+    <h1>Baixar e jogar</h1>
+    <p class="doc-lead">Duas formas: <strong>site na nuvem</strong> (celular/tablet/PC) ou <strong>app Windows</strong> para escola e uso offline.</p>
+
+    <div class="doc-card">
+      <h2>☁️ Jogar na nuvem (recomendado)</h2>
+      <p>Abra o site publicado, toque num jogo e, se quiser, <strong>instale como app</strong> (PWA) no celular ou computador — sem loja de aplicativos.</p>
+      <p id="cloud-url-wrap"><strong>Link do site:</strong> <a id="cloud-play-link" href="../index.html">abrir GameMix</a></p>
+      <p><small>Depois de publicar (GitHub Pages, Netlify, etc.), este link apontará para o seu domínio. Veja <a href="../docs/CLOUD.md">guia na nuvem</a>.</small></p>
+    </div>
+
+    <div class="doc-card">
+      <h2>💻 Windows (desktop offline)</h2>
+      <p>Ideal para laboratório de informática. Não precisa de internet depois de instalado.</p>
+      <p class="download-actions">
+        <a class="btn-download" id="exe-local" href="../downloads/GameMix.exe" download>Baixar GameMix.exe</a>
+      </p>
+      <p id="exe-release-hint" hidden>
+        Ou use a <a id="exe-github" href="#">última versão no GitHub Releases</a>.
+      </p>
+      <ul>
+        <li>Windows 10 ou 11 (64 bits)</li>
+        <li>~16 MB — o Windows pode pedir confirmação na primeira execução</li>
+        <li>Estrelas e progresso ficam no perfil do Windows (<code>%USERPROFILE%\.gamemix</code>)</li>
+      </ul>
+    </div>
+
+    <div class="doc-card">
+      <h2>Publicar você mesmo</h2>
+      <p>Passo a passo completo: <a href="../docs/CLOUD.md">docs/CLOUD.md</a> (GitHub Pages + arquivo para download).</p>
+    </div>
+  </main>
+  <footer class="site-footer"><div class="wrap"><p>Grátis, sem anúncios — <a href="privacidade.html">privacidade</a>.</p></div></footer>
+  <script type="module" src="../js/pages/baixar.js"></script>
+</body>
+</html>

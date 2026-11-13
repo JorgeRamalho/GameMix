@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Privacidade — GameMix</title>
+  <meta name="description" content="Política de privacidade GameMix: dados locais, crianças, LGPD.">
+  <link rel="icon" href="../assets/icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../css/gamemix.css">
+  <link rel="stylesheet" href="../css/pages.css">
+  <script>
+    try {
+      var p = JSON.parse(localStorage.getItem("gamemix-prefs-v1") || "{}");
+      if (p.textScale) document.documentElement.style.setProperty("--text-scale", p.textScale);
+      if (p.reduceMotion) document.documentElement.dataset.reduceMotion = "1";
+    } catch (e) {}
+  </script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap bar">
+      <a class="brand" href="../index.html"><span class="brand-emoji" aria-hidden="true">🎮</span> GameMix</a>
+    </div>
+  </header>
+  <main class="wrap doc-main">
+    <nav class="doc-nav" aria-label="Institucional">
+      <a href="../index.html">Jogos</a>
+      <a href="sobre.html">Sobre</a>
+      <a href="educadores.html">Educadores</a>
+      <a href="metricas.html">Métricas</a>
+    </nav>
+    <h1>Privacidade e crianças</h1>
+    <p class="doc-lead">Última atualização: novembro de 2026. O GameMix foi desenhado para minimizar dados pessoais.</p>
+
+    <div class="doc-card">
+      <h2>O que coletamos</h2>
+      <p><strong>Nada é enviado automaticamente para servidores do GameMix.</strong> Tudo abaixo fica apenas no seu navegador ou computador:</p>
+      <ul>
+        <li><strong>Estrelas e progresso</strong> — chave <code>gamemix-progress-v1</code> (web) ou arquivo em <code>~/.gamemix/</code> (Python).</li>
+        <li><strong>Preferências</strong> — texto maior, animações, opt-in de métricas (<code>gamemix-prefs-v1</code>).</li>
+        <li><strong>Métricas locais (opcional)</strong> — aberturas de jogos, fases e vitórias (<code>gamemix-analytics-v1</code>). Você pode desligar no menu Acessibilidade.</li>
+        <li><strong>Tutorial inicial</strong> — se você já viu o cartão de boas-vindas (<code>gamemix-coach</code>).</li>
+      </ul>
+    </div>
+
+    <div class="doc-card">
+      <h2>Crianças (LGPD)</h2>
+      <p>Não pedimos nome, e-mail, foto nem conta. O tratamento é de <strong>dados mínimos no dispositivo</strong>, com finalidade educacional e melhoria da experiência local.</p>
+      <p>Responsáveis podem apagar dados limpando o armazenamento do site no navegador ou removendo o arquivo de progresso no Python.</p>
+    </div>
+
+    <div class="doc-card">
+      <h2>Voz e rede</h2>
+      <p>A síntese de voz usa recursos do próprio sistema/navegador. Fontes do Google são carregadas apenas se você acessar pela web (como qualquer site).</p>
+    </div>
+
+    <div class="doc-card">
+      <h2>Contato</h2>
+      <p>Para dúvidas sobre privacidade no seu deploy, documente o e-mail do mantenedor no README do seu fork.</p>
+    </div>
+  </main>
+  <footer class="site-footer"><div class="wrap"><p>Transparência gera confiança — especialmente com famílias.</p></div></footer>
+</body>
+</html>

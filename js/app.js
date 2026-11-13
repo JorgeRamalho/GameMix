@@ -1,12 +1,21 @@
 import { games } from "./games/index.js";
 import { addStars, BehaviorEngine, loadProgress, setSound, speakPortuguese, unlockAudio } from "./engine.js";
+import { beginSession, trackGameExit } from "./lib/analytics.js";
 import { HOME_LINE } from "./lib/narrator.js";
+import { applyPrefs, mountPreferencesPanel } from "./lib/preferences.js";
 
 const home = document.querySelector("#home");
 const root = document.querySelector("#game-root");
 const stars = document.querySelector("[data-stars]");
 const soundButton = document.querySelector("[data-sound]");
 const coach = document.querySelector("#coach");
+const prefsSlot = document.querySelector("#prefs-slot");
+
+let lastGameId = "";
+
+applyPrefs();
+mountPreferencesPanel(prefsSlot);
+beginSession();
 
 const engine = new BehaviorEngine({
   root,
@@ -21,6 +30,8 @@ if (stars) stars.textContent = String(loadProgress().stars);
 
 function showHome() {
   const wasGame = document.body.dataset.screen === "game";
+  if (wasGame && lastGameId) trackGameExit(lastGameId);
+  lastGameId = "";
   engine.stop();
   if (root) root.hidden = true;
   if (home) home.hidden = false;
@@ -34,6 +45,7 @@ function syncRoute() {
     if (home) home.hidden = true;
     if (root) root.hidden = false;
     document.body.dataset.screen = "game";
+    lastGameId = id;
     engine.start(id);
     return;
   }

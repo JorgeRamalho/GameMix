@@ -1,0 +1,42 @@
+name: Deploy site (GitHub Pages)
+
+on:
+  push:
+    branches: [main, master]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: true
+
+jobs:
+  deploy:
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Montar site estático
+        run: |
+          mkdir -p _site
+          rsync -a \
+            --exclude node_modules \
+            --exclude python/.venv \
+            --exclude python/build \
+            --exclude python/dist \
+            --exclude test-results \
+            --exclude playwright-report \
+            --exclude .git \
+            ./ _site/
+          cp _site/config/robots.txt _site/robots.txt
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+      - uses: actions/deploy-pages@v4
+        id: deployment

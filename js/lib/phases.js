@@ -1,3 +1,4 @@
+import { trackPhaseComplete } from "./analytics.js";
 import { phaseTransitionOut } from "./gameExperience.js";
 import { levelName, LEVEL_NAMES } from "./levels.js";
 import { phaseStartLine } from "./narrator.js";
@@ -32,6 +33,7 @@ export function phaseBanner(phaseIndex, total) {
  * Encerra a fase atual e avança ou finaliza o jogo.
  */
 export function completePhase(ctx, phaseIndex, total, runPhase, winMessage) {
+  if (ctx.gameId) trackPhaseComplete(ctx.gameId, phaseIndex);
   if (phaseIndex >= total - 1) {
     ctx.win(winMessage);
     return;

@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sobre — GameMix</title>
+  <meta name="description" content="Ateliê de microjogos educativos para crianças, em português, sem anúncios.">
+  <link rel="icon" href="../assets/icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../css/gamemix.css">
+  <link rel="stylesheet" href="../css/pages.css">
+  <script>
+    try {
+      var p = JSON.parse(localStorage.getItem("gamemix-prefs-v1") || "{}");
+      if (p.textScale) document.documentElement.style.setProperty("--text-scale", p.textScale);
+      if (p.reduceMotion) document.documentElement.dataset.reduceMotion = "1";
+    } catch (e) {}
+  </script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap bar">
+      <a class="brand" href="../index.html"><span class="brand-emoji" aria-hidden="true">🎮</span> GameMix</a>
+    </div>
+  </header>
+  <main class="wrap doc-main" id="conteudo">
+    <nav class="doc-nav" aria-label="Institucional">
+      <a href="../index.html">Jogos</a>
+      <a href="educadores.html">Educadores</a>
+      <a href="privacidade.html">Privacidade</a>
+      <a href="metricas.html">Métricas</a>
+    </nav>
+    <h1>Sobre o GameMix</h1>
+    <p class="doc-lead">
+      Ateliê de microjogos educativos para crianças de 3 a 8 anos: memória, contagem, coordenação e vocabulário — em português, com 10 fases, estrelas e sem anúncios.
+    </p>
+    <div class="doc-card">
+      <h2>O que entregamos</h2>
+      <ul>
+        <li><strong>20 jogos</strong> na web, instaláveis como PWA no celular ou tablet.</li>
+        <li><strong>Versão Python</strong> para laboratório e uso offline no computador.</li>
+        <li><strong>Voz em português</strong> e inglês explicado para a família.</li>
+        <li><strong>Privacidade:</strong> sem cadastro; progresso e métricas opcionais só no aparelho.</li>
+      </ul>
+    </div>
+    <div class="doc-card">
+      <h2>Para quem</h2>
+      <p>Famílias, educação infantil e projetos de inclusão digital. Materiais para professores em <a href="educadores.html">Para educadores</a>.</p>
+    </div>
+    <div class="doc-card">
+      <h2>Marca</h2>
+      <p>Identidade visual alegre: amarelo marcador, traços arredondados e desafios curtos. Ver <a href="../docs/design-system.md">design system</a> no repositório.</p>
+    </div>
+  </main>
+  <footer class="site-footer"><div class="wrap"><p>GameMix — brincar é aprender.</p></div></footer>
+</body>
+</html>

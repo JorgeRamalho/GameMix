@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Para educadores — GameMix</title>
+  <meta name="description" content="Mapa de habilidades BNCC e jogos GameMix para educação infantil.">
+  <link rel="icon" href="../assets/icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../css/gamemix.css">
+  <link rel="stylesheet" href="../css/pages.css">
+  <script>
+    try {
+      var p = JSON.parse(localStorage.getItem("gamemix-prefs-v1") || "{}");
+      if (p.textScale) document.documentElement.style.setProperty("--text-scale", p.textScale);
+      if (p.reduceMotion) document.documentElement.dataset.reduceMotion = "1";
+    } catch (e) {}
+  </script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap bar">
+      <a class="brand" href="../index.html"><span class="brand-emoji" aria-hidden="true">🎮</span> GameMix</a>
+    </div>
+  </header>
+  <main class="wrap doc-main">
+    <nav class="doc-nav" aria-label="Institucional">
+      <a href="../index.html">Jogos</a>
+      <a href="sobre.html">Sobre</a>
+      <a href="privacidade.html">Privacidade</a>
+      <a href="metricas.html">Métricas</a>
+    </nav>
+    <h1>Para educadores</h1>
+    <p class="doc-lead">Sugestão de uso em Educação Infantil e anos iniciais. Campanhas de 10 fases com dificuldade progressiva.</p>
+
+    <div class="doc-card">
+      <h2>Como usar em sala</h2>
+      <ol>
+        <li>Escolha 1 jogo alinhado à habilidade da semana.</li>
+        <li>Rodízio de 10–15 min em duplas (tablet ou PC).</li>
+        <li>Converse após a sessão: “O que você precisou lembrar?”</li>
+        <li>Consulte <a href="metricas.html">métricas locais</a> (com consentimento dos responsáveis) para ver engajamento.</li>
+      </ol>
+    </div>
+
+    <div class="doc-card">
+      <h2>Jogos e habilidades (referência BNCC)</h2>
+      <table class="doc-table">
+        <thead>
+          <tr>
+            <th>Jogo</th>
+            <th>Habilidades trabalhadas</th>
+            <th>Referência BNCC (EI / EF)</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr><td>Memória</td><td>Atencção, pares, vocabulário</td><td>EI03EO04, EF15LP01</td></tr>
+          <tr><td>Matemática</td><td>Contagem, adição até 5</td><td>EI03MA01, EF01MA03</td></tr>
+          <tr><td>Ordenar</td><td>Ordem numérica</td><td>EI03MA01</td></tr>
+          <tr><td>Sequência</td><td>Memória auditiva/visual</td><td>EI03EO04</td></tr>
+          <tr><td>Semáforo</td><td>Inibição, atenção</td><td>EI03CG01</td></tr>
+          <tr><td>Snake / Tetris</td><td>Planejamento, coordenação</td><td>EI03CG02, EF15LP18</td></tr>
+          <tr><td>Alvo / Futebol</td><td>Motricidade fina, mira</td><td>EI03CG04</td></tr>
+          <tr><td>Inglês</td><td>Escuta, vocabulário inicial</td><td>EF02LI01</td></tr>
+          <tr><td>Animais</td><td>Nomeação, natureza</td><td>EI03ET05</td></tr>
+          <tr><td>Colorir</td><td>Criatividade, paciência</td><td>EI02EO02</td></tr>
+          <tr><td>Ligar / Sombras</td><td>Associação, percepção</td><td>EI03EO04</td></tr>
+          <tr><td>Quebra-cabeça</td><td>Espaço, persistência</td><td>EI03EO05</td></tr>
+        </tbody>
+      </table>
+      <p><small>Referencias são sugestões pedagógicas; adapte à sua rede e documentos locais.</small></p>
+    </div>
+
+    <div class="doc-card">
+      <h2>Versão Python na escola</h2>
+      <p>Ideal para laboratório sem internet. Veja <code>python/README.md</code> e o script <code>build_exe.ps1</code> para gerar instalador Windows.</p>
+    </div>
+  </main>
+  <footer class="site-footer"><div class="wrap"><p>Kit completo e licença escolar: ver <a href="../docs/modelo-negocio.md">modelo de negócio</a>.</p></div></footer>
+</body>
+</html>

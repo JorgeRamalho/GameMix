@@ -19,6 +19,7 @@ import {
   mountPhase,
   updateStreakDisplay,
 } from "./lib/gameExperience.js";
+import { trackGameStart, trackGameWin } from "./lib/analytics.js";
 import { hashSeed } from "./lib/playVariety.js";
 import {
   installSpeechVoiceListener,
@@ -465,6 +466,7 @@ export class BehaviorEngine {
     shell.dataset.runIndex = "0";
     this.current = { id, game, ctx, shell, runIndex: 0 };
     game.mount(ctx);
+    trackGameStart(id);
     document.title = `${game.title} — GameMix`;
     unlockAudio();
     gameEntryLines(game).forEach((line) => speakPortuguese(line));
@@ -521,6 +523,7 @@ export class BehaviorEngine {
     const ctx = this.current?.ctx;
     if (!ctx || ctx.won) return;
     ctx.won = true;
+    trackGameWin(this.current?.id);
     this.onStars?.(3);
     playTone("win");
     haptic("win");

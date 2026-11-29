@@ -66,4 +66,4 @@ Projeto educacional. Fotos de animais: ver [`assets/animals/CREDITS.md`](./asset
 
 ## Autor
 
-**Jorge R. Barbosa** · [LinkedIn](https://www.linkedin.com/in/jorge-r-barbosa-aabb0417b/) · [GitHub](https://github.com/JorgeRamalho) · contato: 41 99143-4153
+**Jorge R. Barbosa** · [LinkedIn](https://www.linkedin.com/in/jorge-ramalho-barbosa-aabb0417b/) · [GitHub](https://github.com/JorgeRamalho) · contato: 41 99143-4153
